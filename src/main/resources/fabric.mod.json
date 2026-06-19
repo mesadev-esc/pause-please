@@ -3,25 +3,34 @@
 	"id": "pause-please",
 	"version": "${version}",
 	"name": "Pause Please",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Minecraft is fun. Your eyes are not infinite. Pause Please politely yells at you to take a break every now and then.",
 	"authors": [
-		"Me!"
+		"mesadev"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
 		"sources": "https://github.com/FabricMC/fabric-example-mod"
 	},
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/pause-please/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
 			"dev.mesa.pauseplease.PausePlease"
+		],
+		"client": [
+			"dev.mesa.pauseplease.client.PausePleaseClient"
+		],
+		"modmenu": [
+			"dev.mesa.pauseplease.client.ModMenuImplementation"
 		]
 	},
 	"mixins": [
 		"pause-please.mixins.json"
 	],
+	"suggests": {
+		"modmenu": "*"
+	},
 	"depends": {
 		"fabricloader": ">=0.19.3",
 		"minecraft": "~26.2",
